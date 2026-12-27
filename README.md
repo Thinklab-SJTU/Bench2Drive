@@ -161,31 +161,23 @@ Use the command line: *huggingface-cli download --repo-type dataset --resume-dow
 
 | Method | Driving Score ↑ | Success Rate ↑ | Efficiency ↑ | Comfort ↑ |
 | ------ | --------------: | -------------: | -----------: | --------: |
-| [LEAD](https://arxiv.org/abs/2512.20563) |     **95.59** |    **87.28** |      201.55 |     20.56 |
-| [Simlingo](https://arxiv.org/abs/2503.09594) |         86.55 |        70.45 | **251.72** |     35.47 |
-| [Drive-π0](https://arxiv.org/abs/2505.16278) |         69.71 |        45.91 |      178.07 |     10.80 |
-| [DriveTransformer](https://arxiv.org/abs/2503.07656) |         60.20 |        35.91 |      168.87 |     17.22 |
-| [DriveAdapter](https://arxiv.org/abs/2308.00398) |         54.96 |        30.45 |       91.82 |     20.63 |
-| [ThinkTwice](https://arxiv.org/abs/2305.06242) |         52.84 |        27.73 |       90.73 |     19.76 |
-| [TCP](https://arxiv.org/abs/2206.08129) |         51.44 |        26.36 |       75.67 |     30.16 |
-| [UniAD](https://arxiv.org/abs/2212.10156) |         38.69 |        19.09 |      120.16 |     64.09 |
-| [VAD](https://arxiv.org/abs/2303.12077) |         38.65 |        17.27 |      163.74 | **67.34** |
-| [ADMLP](https://arxiv.org/abs/2305.10430) |         35.39 |         0.00 |       64.92 |     20.95 |
+| PDM-Lite | **93.19** | **85.45** | 241.69 | 27.16 |
+| [SimLingo](https://arxiv.org/abs/2503.09594) | 85.98 | 68.64 | **244.04** | 31.62 |
+| [TCP](https://arxiv.org/abs/2206.08129) | 56.09 | 30.00 | 90.02 | 22.40 |
+| [UniAD](https://arxiv.org/abs/2212.10156) | 39.82 | 17.73 | 128.73 | 57.65 |
+| [VAD](https://arxiv.org/abs/2303.12077) | 39.28 | 14.55 | 170.15 | **62.54** |
+| [ADMLP](https://arxiv.org/abs/2305.10430) | 46.43 | 5.91 | 66.93 | 16.01 |
 
 **Multi-Ability Results (%) ↑**
 
 | Method | Overtaking | Merging | Emergency_Brake | Give_Way | Traffic_Signs | Mean |
 | ------ | ---------: | ------: | --------------: | -------: | ------------: | ----: |
-| [LEAD](https://arxiv.org/abs/2512.20563) |     **89.86** |    **73.44** |        **98.25** | **50.00** |     **97.67** | **81.84** |
-| [Simlingo](https://arxiv.org/abs/2503.09594) |         63.77 |     60.94 |           91.23 | **50.00** |         90.70 |     71.34 |
-| [Drive-π0](https://arxiv.org/abs/2505.16278) |         24.64 |     39.06 |           73.68 |     33.33 |         66.86 |     47.52 |
-| [DriveTransformer](https://arxiv.org/abs/2503.07656) |         30.43 |     39.06 |           49.12 |      0.00 |         61.63 |     36.05 |
-| [DriveAdapter](https://arxiv.org/abs/2308.00398) |         26.09 |     21.88 |           64.90 |     33.33 |         69.18 |     43.08 |
-| [ThinkTwice](https://arxiv.org/abs/2305.06242) |         20.29 |     20.31 |           59.64 |     33.33 |         66.86 |     40.09 |
-| [TCP](https://arxiv.org/abs/2206.08129) |         14.49 |     14.06 |           59.64 |     33.33 |         63.95 |     37.10 |
-| [UniAD](https://arxiv.org/abs/2212.10156) |         11.59 |     10.94 |           40.35 |     33.33 |          8.14 |     20.87 |
-| [VAD](https://arxiv.org/abs/2303.12077) |         13.04 |     17.19 |           29.82 |     16.67 |         19.77 |     19.30 |
-| [ADMLP](https://arxiv.org/abs/2305.10430) |          0.00 |      0.00 |            0.00 |      0.00 |         45.35 |      9.07 |
+| PDM-Lite | **95.56** | **76.25** | **96.67** | **60.00** | **91.58** | **84.01** |
+| [SimLingo](https://arxiv.org/abs/2503.09594) | 64.44 | 58.75 | 83.33 | 50.00 | 88.42 | 68.99 |
+| [TCP](https://arxiv.org/abs/2206.08129) | 20.00 | 16.88 | 56.67 | 40.00 | 63.16 | 39.34 |
+| [UniAD](https://arxiv.org/abs/2212.10156) | 15.56 | 10.39 | 31.67 | 30.00 | 20.00 | 21.52 |
+| [VAD](https://arxiv.org/abs/2303.12077) | 11.11 | 10.26 | 23.33 | 30.00 | 15.79 | 18.10 |
+| [ADMLP](https://arxiv.org/abs/2305.10430) | 0.00 | 4.00 | 6.67 | 0.00 | 60.00 | 14.13 |
 
 - V0.0.3(Last Major Version)
   
